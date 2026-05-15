@@ -1,0 +1,11 @@
+logs
+*.log
+npm-debug.log*
+dist
+dist-ssr
+*.local
+node_modules
+.DS_Store
+
+# Local tooling (portable Node, etc.) — not part of the site source
+.tools
